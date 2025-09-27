@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TrendyThreads</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>TrendyThreads</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h2>Discover the Latest Fashion Trends</h2>
+    <p>Style that speaks for itself.</p>
+    <button onclick="scrollToShop()">Shop Now</button>
+  </section>
+
+  <section id="shop" class="products">
+    <h2>New Arrivals</h2>
+    <div class="product-grid">
+      <!-- Example product -->
+      <div class="product-card">
+        <img src="https://www.yourprint.in/new-admin-ajax.php?action=resize_outer_image&cfcache=all&url=med-s3/d-i-o/Tshirts/Women/tshirt_hs_oversized_women_pat_d28_o.jpg&resizeTo=600" alt="T-Shirt" />
+        <h3>Classic T-Shirt</h3>
+        <p>$25</p>
+        <button onclick="addToCart('Classic T-Shirt', 25)">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="https://levi.in/cdn/shop/files/A94900007_01_Elevated.jpg?v=1743418283" alt="Jeans" />
+        <h3>Blue Jeans</h3>
+        <p>$40</p>
+        <button onclick="addToCart('Blue Jeans', 40)">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="cart" id="cart-section">
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <p>Total: $<span id="cart-total">0</span></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 TrendyThreads. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

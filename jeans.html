@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>T-Shirt Store</title>
+  <style>
+    /* Embedded CSS */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      padding: 20px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    header h1 {
+      color: #333;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .product {
+      background: white;
+      padding: 15px;
+      border-radius: 8px;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .product img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 5px;
+    }
+
+    .product h2 {
+      font-size: 18px;
+      margin: 10px 0 5px;
+    }
+
+    .product p {
+      font-size: 16px;
+      color: #555;
+      margin-bottom: 10px;
+    }
+
+    button {
+      padding: 10px 15px;
+      background: #007bff;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #0056b3;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>JEANS VARITY</h1>
+  </header>
+  <div id="cart-counter" style="text-align: center; margin-bottom: 20px; font-size: 18px;">
+  Cart: <span id="cart-count">0</span> item(s)
+</div>
+
+
+  <main class="product-grid">
+    <div class="product">
+      <img src="https://media.landmarkshops.in/cdn-cgi/image/h=730,w=540,q=85,fit=cover/max-new/1000014741076-Green-OLIVEGREEN-1000014741076_01-2100.jpg" alt="Model 1">
+      <h2>SOLID CARGO</h2>
+      <p>$19.99</p>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://freakins.com/cdn/shop/files/14March_0760-Edit.jpg?v=1749907404&width=1000" alt="Model 2">
+      <h2>BOOTCUT</h2>
+      <p>$21.99</p>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://m.media-amazon.com/images/I/71rMc0gRTgL._UY1100_.jpg" alt="Model 3">
+      <h2>BAGGY</h2>
+      <p>$18.50</p>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://assets.myntassets.com/w_412,q_30,dpr_3,fl_progressive,f_webp/assets/images/30042674/2024/8/9/ea4ff8a6-253d-4e2e-972d-ba6c5111bf451723208015794-The-Roadster-Life-Co-Women-Stylish-Take-Faded-Straight-Fit-J-1.jpg" alt="Model 4">
+      <h2>SLIT</h2>
+      <p>$22.00</p>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://freakins.com/cdn/shop/files/ComDSC00288-Edit-2_1b6fe61d-ead4-409f-8afd-b2155ecfbb58.jpg?v=1749908409&width=1333" alt="Model 5">
+      <h2>SKINNY</h2>
+      <p>$24.99</p>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://m.media-amazon.com/images/S/aplus-media-library-service-media/5b621879-967d-40d6-9a53-0ce7c0a748b3.__CR0,0,600,800_PT0_SX300_V1___.jpeg" alt="Model 6">
+      <h2>HIGH WAIST</h2>
+      <p>$20.00</p>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://m.media-amazon.com/images/I/41+RjDyxtLL._UY1100_.jpg" alt="Model 7">
+      <h2>BELL BOTTOM</h2>
+      <p>$19.00</p>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://m.media-amazon.com/images/I/61fUwiXIlML._UY1100_.jpg" alt="Model 8">
+      <h2>KATECLO</h2>
+      <p>$25.00</p>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://ksubi.com.au/cdn/shop/collections/Denim_Category_Slider_WomensPointer_701a91e0-7f12-43c6-9879-1d18bdb651f1.jpg?v=1745851770" alt="Model 9">
+      <h2>DENIM</h2>
+      <p>$17.99</p>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://media.landmarkshops.in/cdn-cgi/image/h=730,w=540,q=85,fit=cover/max-new/1000013983696-Blue-MIDBLUE-1000013983696_01-2100.jpg" alt="Model 10">
+      <h2>CARGO</h2>
+      <p>$23.50</p>
+      <button>Add to Cart</button>
+    </div>
+    <div class="product">
+      <img src="https://img.ltwebstatic.com/images3_pi/2021/11/11/163661914129f2fd9fa3cf8df0651d6e35709d5ca2_thumbnail_720x.jpg" alt="Model 9">
+      <h2>BAGGY</h2>
+      <p>$17.99</p>
+      <button>Add to Cart</button>
+    </div>
+<div class="product">
+      <img src="https://freakins.com/cdn/shop/files/4thjuly24_14654.jpg?v=1749907213&width=1000" alt="Model 9">
+      <h2>WHITE LEG</h2>
+      <p>$17.99</p>
+      <button>Add to Cart</button>
+    </div>
+
+  </main>
+</body>
+</html>
+<script>
+  let cartCount = 0;
+
+  // Get all "Add to Cart" buttons
+  const addToCartButtons = document.querySelectorAll('button');
+
+  addToCartButtons.forEach((button) => {
+    button.addEventListener('click', function () {
+      // Increase cart count
+      cartCount++;
+      document.getElementById('cart-count').textContent = cartCount;
+
+      // Get product name and price
+      const productCard = button.closest('.product');
+      const productName = productCard.querySelector('h2').textContent;
+      const productPrice = productCard.querySelector('p').textContent;
+
+      // Optionally, show an alert (or use a toast notification)
+      alert(`${productName} (${productPrice}) has been added to your cart!`);
+    });
+  });
+</script>
